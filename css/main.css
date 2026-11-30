@@ -246,3 +246,6 @@ button{font-family:inherit;cursor:pointer}
 .page-hero h1 em{font-style:italic;font-weight:700;color:var(--red)}
 .page-hero .lead{margin-top:24px;max-width:54ch;font:500 16px/1.8 var(--sans);color:rgba(255,255,255,.72)}
 .page-hero .lead strong{color:#fff;font-weight:700}
+
+.footer-base a{color:rgba(255,255,255,.75);border-bottom:1px solid transparent}
+.footer-base a:hover,.footer-base a:focus-visible{color:#fff;border-bottom-color:var(--red)}
